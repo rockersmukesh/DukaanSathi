@@ -6,6 +6,7 @@ frontend/.next/
 backend/.venv/
 backend/__pycache__/
 backend/**/__pycache__/
+backend/*.db
 *.py[cod]
 
 # Environment and local tooling
